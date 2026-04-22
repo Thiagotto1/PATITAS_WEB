@@ -1,0 +1,87 @@
+.contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: white;
+    display: flex;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.contacto {
+    width: 40%;
+    background-color: white;
+    padding: 30px;
+    border-right: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.info {
+    text-align: center;
+}
+
+.info h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #212529;
+}
+
+.info p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: gray;
+}
+
+.formulario {
+    width: 60%;
+    padding: 30px;
+    background-color: white;
+}
+
+.formulario h2 {
+    color: #4CAF50;
+    margin-top: 0;
+}
+
+.formulario p {
+    margin-top: -10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    background-color: #f1f2fb;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+form button {
+    background-color: #1b9271;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #4CAF50;
+    ;
+}
+
+.mensaje {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #212529;
+    display: none;
+}

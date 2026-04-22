@@ -1,0 +1,114 @@
+
+.container1 {
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #4CAF50;
+    border-bottom: 5px solid #4CAF50;
+}
+
+.container1 h2 {
+    text-align: center;
+    color: #292121;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: #f5fdf6;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #4CAF50;
+    
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: #292121;
+    /* Texto oscuro para las etiquetas */
+    font-weight: 500;
+    
+}
+
+.required {
+    color: red;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #f5fdf6;
+    color: #292121;
+    
+    
+}
+
+textarea {
+    resize: vertical;
+    
+}
+
+button {
+    margin-top: 20px;
+    background-color: #4CAF50;
+    /* Botón verde para mantener la coherencia */
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #43a047;
+    /* Verde oscuro al pasar el mouse */
+}
+
+.mensaje-exito {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #d1fae5;
+    /* Fondo suave verde claro */
+    color: #065f46;
+    /* Texto verde oscuro */
+    border: 2px solid #10b981;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

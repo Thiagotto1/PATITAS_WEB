@@ -1,0 +1,85 @@
+/*  body {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+}
+*/
+.navbar-nav .nav-link {
+  white-space: nowrap;
+}
+
+.logo-img {
+  width: 90px;
+  height: 90px;
+}
+
+@media (max-width: 768px) {
+  .logo-img {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+.carousel-inner img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+
+.hero {
+  padding: 40px 0;
+  background-color: #f5fdf6;
+}
+
+.servicio img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.btn-success {
+  background-color: #4CAF50;
+  border-color: #4CAF50;
+  transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #43a047;
+  border-color: #43a047;
+}
+
+
+/* SECCIÓN ACERCA DE LA CLÍNICA */
+.about-clinic {
+  padding: 60px 0;
+  background-color: none;
+}
+
+.about-clinic h2 {
+  color: #212529;
+  margin-bottom: 20px;
+}
+
+.about-clinic p {
+  color: #212529;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.btn-custom {
+  background-color: #212529;
+  color: #e0f7e9;
+  border: 2px solid #e0f7e9;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn-custom:hover {
+  background-color: #4CAF50;
+
+  color: white;
+}
+
+/* SECCIÓN SERCIVIS */
+

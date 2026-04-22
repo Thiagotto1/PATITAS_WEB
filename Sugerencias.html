@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de Sugerencias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="estilos.css" />
+    <link rel="stylesheet" href="Sugerencias.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="imagenes/logotipo.png" alt="Logo" class="logo-img" />
+                <span class="vr mx-1"></span>
+                <span class="fw-bold text-success">Vida Animal</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="adopcion.html">Galería de Mascotas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="veterinaria.html">Veterinaria</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-success fw-semibold" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Canal de Reclamos y Mejoras
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Sugerencias.html">Sugerencias</a></li>
+                            <li><a class="dropdown-item" href="Reclamaciones.html">Reclamaciones</a></li>
+                        </ul>
+                    </li>
+                    <form class="d-flex" role="search">
+                        <input class="form-control form-control-sm" type="search" placeholder="Buscar..."
+                            aria-label="Buscar" />
+                    </form>
+            </div>
+        </div>
+        </div>
+    </nav>
+
+    <div class="contenedor">
+        <div class="contacto">
+            <div class="info">
+                <img width="40" height="40"
+                    src="data:image/png;base64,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"
+                    alt="marker">
+                <h3>Dirección</h3>
+                <p>Av. Mascotas Felices 123<br />Ciudad Lima</p>
+            </div>
+            <div class="info">
+                <img width="40" height="40"
+                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAAsTAAALEwEAmpwYAAADW0lEQVR4nO2az0tVQRTHj5FZkEg/iKBFUQS1yegVRURCmLzumXfPudKNqCBoYatq0/4ZFG1KaFEgBC2Cgpd35qnhLiSwtH8gylpEbfplZVnpQo15rwgNc+7zSvdO9wNneYc73zkzc+acA5CSkpKSkpJSCQ03ji/OST6EirqF5BFU9BC7cQ3YDirOoKIrKPmdUDw51eiRX/AXgW2IjuZNqKhVKHr+56SnmeRLYAtO0d2JivpmnfRUASaw6Lpgiat/CzX531thyOloXgtJRkjurGzyZUNF/Zn2lmpIKij541wE+CnCZfifBRBJPg+EosKcBUjyeZALvH3RCJDU+GASqoSix5GJIDkPScNRdCoqAfStAEmjseDX6Tg/Ig+4AEkEJbdFMPn72Z5sDSQRp+CvRslfK3Z9yU/wLi6DJIMVewG9zUreAEmnqeAv1/d5yMl/dxTtBlsQis6G2PMTjuRjYBPZnmyNUT6gvPrXwEZQkWMowKBOmYGNoKJbhoFPK9iIF3irUNF7g3NgFAOvHmwEA++oaQzgF/ylYCNC0U3D8+A22IhbdGtR8jMTEfSjCmxEBN4OVDRmcCCOo/R8sBGUfMLwVhjLBd5+sBGUfNUwQhwWgbcNbKOht2EhKrpn6AlfhOQmsA2WvEJHgIaeMKoLq2HG1zlFVHRRSB7QQVYsaw6kaJ1Q9MrQE8ZF4J02GVfnE4Tk3mkiDsQy24wdzRtR8usQL8c7OvX2l/HWz5ycpU9YdA9C3MDAqxeSPxiLoOipo2jr9HFygbcLFb2ZRcAJXa6PXdpdSN5TOvUNRdDXJCo69+sViYF3WCdVQnzfH7stgYozOi1m7gklbxjU+QS9suG+K307FLtSnNDNFZJfhp9MhRbHLUHl28HsiozI9JaIVc8SS15hGixF6A0PIHYRozQMm6PwAsmfIY4IRSdNXpERCNAFcQXLN8S8nguxf4K7RbdWKG6fp/0/7Bf8JZAEhKIjRonWcO5/HZJXfuPIvMEpunshucUXMqxAzWT0Ip/PL4CkkmlvqUbJZyrtVENF58EGRJdYqUvzYfsTHMmbwSaccpNGWymdNvvq94GtNBb8unLj1gwJEskjB4rudrCeSagq9zHqZk7duFGyINeZ2/Kvfy0lJSUlJQWSwQ94d6BA9Uz8HgAAAABJRU5ErkJggg=="
+                    alt="phone">
+                <h3>Teléfono</h3>
+                <p>(123) 456-7890<br />901 416 264</p>
+            </div>
+            <div class="info">
+                <img width="40" height="40"
+                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEI0lEQVR4nO2dS4gcVRSGKxoVFIKgKyGKunDnA8WACoNCpO1zuu7pkd66zNaVCCoZEUGRbFwGxEWW48w5lQnEBMGsXQTFZJG4Ex+49e1Cc+VOHtMjI6G6Hvfe6v+DH5qGrq5zv+7+u6C6qygAAAAAAAAAAAAAAAAAAADAnhw+e/iusbln2JyQTmfIdBbWIqxJWJveRJRV+QSrKKv8xSYekT3i/mRzm2Nzj3dnwhf7WOUtMvd3/IEli4S1InNvdOKDzL0Xe0DONGTu3VZljDeno9hDce5RebEdG77YRyoXow9kmUfl61Z8XP0mlcBAln/GVXmosRAy93rsQXgoUXmtsZCyKu9jlU+iD2N5h8ydGm+sPlC0BZubkMq3sQfj7OJ+pKp8pTURu6Rs8Z2s8j6OReSmIXP/sMnx0enRgaJrwhEom/si9tCcbNxXrRR4HdbW1m4hkyOk8kv8BZAkQiq/hy9Bs/XZrUUsUPrSTWk3ZXlL33VX2k1ZptKnPkt71yKbe9mZu7vOY16qyqfI3PkByzgfZqyzJmENw1oWTWFz66TyU9235RBLnxYs7fBxzua+C2tZW8AeG1u/sVMqn5dV+Ujt0p/fxhKV9uTk5EE29+nOdtoWcnXH/iBzb8/WZ7cvQ+mTyg91Px1Wzq3sJ5VXydyvu7fXgZC5jV8eV+XzQy19WrC0r51ncOF/1qxLIdsfYVdI5YSo3DOoI32VL0nl6bqlTeY+vCbSxxGy87ZeuPRZ5efoAqyt0r7Zc/QkZO6VdS7X0idzp3iL729W2qkJybD0qdXSTlBILqVPnZR20kISLn3tqrRTF5JY6VOT0lb5vvk+JCKkaemTyokYpU0bqw/VK+3chMyV/uj06I4+Sp9Caet01k9pZyikr9KnKKWdtZAOS19jlXbuQloufYpe2gMRMvfKPjNSebjO/jlzB8lcFRJu13lseK7wnL3Nl50QW7z0FyltVvmtz9myFMI7O395sjl9oWiZycbqs92V9qCFyI3S5y2+t+kc/ZT20IXY4qUfp7SXRAgveKTf/pE2hPhFSv/J40dui1PaSyiEr4tRuRgK+r/7G+5L9yd4AxbCISpXWOWz8NPjkHB7+77Y+7W0Qiy3QIhPKxDi0wqE+LQCIT6tQIhPKxDi0wqE+LQCIT6tQIhPKxDi0wqE+LQCIT6tQIhPKxDi0wqE+LQCIX5wQkjl4/iDyCBCKh81f4eovBN7EB5IwskZbQhZiT0IDyUqzzUWEs4kZ3PfRB/G8g6pXGrtn+aoKqexB+LMQ1VZFm3CKsdiD8WZhsx9UHR0uYqjcU9WlqyyvVYqb4a1K7qCNqePhQu6hFM6Yw/MiWb7dFeVjcnJyaNFr5c8qspDExUX+1JDlEjCWoQ1CT9O7U0EAAAAAAAAAAAAAAAAAABAkRf/AmYNTAHbzSRfAAAAAElFTkSuQmCC"
+                    alt="new-post">
+                <h3>Correo</h3>
+                <p>VidaAnimal.Veterinaria@gmail.com<br />U23230028@utp.edu.pe</p>
+            </div>
+        </div>
+
+        <div class="formulario">
+            <h2><span>Sugerencias</span></h2>
+            <p>coloque sus sugerencias</p>
+            <form id="formularioSugerencias">
+                <input type="text" placeholder="Nombre" required />
+                <input type="email" placeholder="Email" required />
+                <textarea placeholder="Escribe tu sugerencia..." rows="4" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <div class="mensaje" id="mensajeGracias">🎉 ¡Gracias por tu sugerencia! Tu opinión es muy valiosa para
+                nosotros.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const formulario = document.getElementById('formularioSugerencias');
+        const mensaje = document.getElementById('mensajeGracias');
+
+        formulario.addEventListener('submit', function (evento) {
+            evento.preventDefault();
+            mensaje.style.display = 'block';
+            formulario.reset();
+        });
+    </script>
+
+    <footer class="bg-white border-top py-4 text-center">
+        <div class="container">
+            <p class="mb-1 text-muted">📍 Av. Mascotas Felices 123 - Ciudad Lima</p>
+            <p class="mb-1 text-muted">📞 (123) 456-7890</p>
+            <p class="mb-0 text-muted">&copy; 2025 Vida Animal. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
